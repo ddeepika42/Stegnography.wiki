@@ -132,7 +132,7 @@ imhist(stego);
 title('Histogram of Stego Image');
 ```
 ![image](https://github.com/ddeepika42/Stegnography/assets/59677495/96ea519d-e188-49fd-8514-82536a8700ba)
-![image](https://github.com/ddeepika42/Stegnography/assets/59677495/b42f3bb1## -f281-4efc-a9a5-0da8c54c9ed8)
+![image](https://github.com/ddeepika42/Stegnography/assets/59677495/b42f3bb1-f281-4efc-a9a5-0da8c54c9ed8)
 
 ## LAB 4 JSTEG
 ![image](https://github.com/ddeepika42/Stegnography/assets/59677495/a80b8330-b14e-4cd8-b2d9-0113e44cf0e1)
