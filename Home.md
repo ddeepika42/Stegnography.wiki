@@ -201,7 +201,9 @@ title('Stego Image Histogram');
 % You can visually compare the histograms of both images to see if there are any significant differences.
 
 ```
+
 The original and the stego image and their histogram
+
 ![image](https://github.com/ddeepika42/Stegnography/assets/59677495/b99bd59b-a7a1-4322-8379-8af9b6cd8e1b)
 
 ![image](https://github.com/ddeepika42/Stegnography/assets/59677495/14aa0be9-420e-486c-977c-0793a3467576)
@@ -214,6 +216,7 @@ KALI:
 ![image](https://github.com/ddeepika42/Stegnography/assets/59677495/032fdf6b-2b15-4fea-893c-6fc2301d7d41)
 
 ![image](https://github.com/ddeepika42/Stegnography/assets/59677495/aa4c572e-7906-47d6-a3bd-be20e94f2caa)
+
 ![image](https://github.com/ddeepika42/Stegnography/assets/59677495/f594f57b-699f-4a65-a359-889af723da72)
 
 ![image](https://github.com/ddeepika42/Stegnography/assets/59677495/c09bd08f-e927-46e6-a4db-13bad62a9c0f)
