@@ -221,6 +221,55 @@ KALI:
 
 ![image](https://github.com/ddeepika42/Stegnography/assets/59677495/c09bd08f-e927-46e6-a4db-13bad62a9c0f)
 
+## LAB The maximum payload jsteg can embed:
+
+-Download an image of any format and store it in the current directory 
+
+-Create a sample txt file which contains the secret message which is to be embedded with the image.
+
+![image](https://github.com/ddeepika42/Stegnography/assets/59677495/5084a9b7-212f-4be0-8fec-01908d040b72)
+
+Jsteg can be invoked by entering “jsteg”
+
+-To hide the secret message, enter the command : jsteg hide <in.jpg> <secret file name> <out.jpg>
+
+![image](https://github.com/ddeepika42/Stegnography/assets/59677495/0df9d57b-18fb-43a3-a122-c7cbf8261af2)
+![image](https://github.com/ddeepika42/Stegnography/assets/59677495/97a1003c-b490-4601-b0f7-304724dd6e26)
+
+-	First Paragraph: 990 characters 
+-	Second Paragraph: 990 characters 
+-	Third Paragraph: 335 characters
+Total characters = 990 + 990 + 335 = 2,315 characters
+-	Total bits = 2,315 characters * 8 bits/character
+Total bits = 18,520 bits.
+
+-When we try to add more than 18,520 bits the message won’t be embedded into the cover image.
+
+![image](https://github.com/ddeepika42/Stegnography/assets/59677495/b762dff7-126e-44f9-aacc-71aa8c29a8bd)
+
+-Which means that the 2386 size of payload.txt can be embedded into the cover image. 
+![image](https://github.com/ddeepika42/Stegnography/assets/59677495/6a4298d6-345d-4b41-a838-c23f6a25e49c)
+
+-Calculate the psnr for the stego image, do visual attack and histogram attack after jsteg.
+
+![image](https://github.com/ddeepika42/Stegnography/assets/59677495/55afaee6-4c88-4efb-b53a-c8c926aaa089)
+
+![image](https://github.com/ddeepika42/Stegnography/assets/59677495/d0ad56c8-92bb-4107-b059-0ea15d9a4057)
+
+Visual and histogram attack:
+
+-Visual attack: 
+* Involves using image processing tools available in Kali Linux along with manual inspection. 
+* Use an image viewer or editor to open the stego image and visually inspect it for anomalies.
+
+![image](https://github.com/ddeepika42/Stegnography/assets/59677495/b43c240b-909b-48ad-baba-b3f01739c422)
+
+![image](https://github.com/ddeepika42/Stegnography/assets/59677495/8921f120-8314-4a58-b978-1084db839170)
+![image](https://github.com/ddeepika42/Stegnography/assets/59677495/c7757ec9-df72-4ac3-acc2-2ba9df6d89bb)
+
+
+
+
 
 
 
