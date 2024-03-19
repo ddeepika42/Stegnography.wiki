@@ -229,7 +229,7 @@ KALI:
 
 -Create a sample txt file which contains the secret message which is to be embedded with the image.
 
-![image](https://github.com/ddeepika42/Stegnography/assets/59677495/5084a9b7-212f-4be0-8fec-01908d040b72)
+![image](https://github.com/ddeepika42/Stegnography/assets/59677495/63968233-451c-42b0-b92a-acb3d3dc91cf)
 
 Jsteg can be invoked by entering “jsteg”
 
