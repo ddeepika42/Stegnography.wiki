@@ -222,7 +222,7 @@ KALI:
 ![image](https://github.com/ddeepika42/Stegnography/assets/59677495/c09bd08f-e927-46e6-a4db-13bad62a9c0f)
 
 ## LAB The maximum payload jsteg can embed:
-
+### 5. Check the maximum payload jsteg can embed
 -Download an image of any format and store it in the current directory 
 
 -Create a sample txt file which contains the secret message which is to be embedded with the image.
@@ -250,7 +250,7 @@ Total bits = 18,520 bits.
 -Which means that the 2386 size of payload.txt can be embedded into the cover image. 
 ![image](https://github.com/ddeepika42/Stegnography/assets/59677495/6a4298d6-345d-4b41-a838-c23f6a25e49c)
 
--Calculate the psnr for the stego image, do visual attack and histogram attack after jsteg.
+### 6.Calculate the psnr for the stego image, do visual attack and histogram attack after jsteg.
 
 ![image](https://github.com/ddeepika42/Stegnography/assets/59677495/55afaee6-4c88-4efb-b53a-c8c926aaa089)
 
