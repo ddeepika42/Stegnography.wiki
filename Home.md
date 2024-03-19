@@ -222,7 +222,9 @@ KALI:
 ![image](https://github.com/ddeepika42/Stegnography/assets/59677495/c09bd08f-e927-46e6-a4db-13bad62a9c0f)
 
 ## LAB The maximum payload jsteg can embed:
-### 5. Check the maximum payload jsteg can embed
+
+### 4. Installation and implementation of jsteg.
+
 -Download an image of any format and store it in the current directory 
 
 -Create a sample txt file which contains the secret message which is to be embedded with the image.
@@ -231,9 +233,16 @@ KALI:
 
 Jsteg can be invoked by entering “jsteg”
 
--To hide the secret message, enter the command : jsteg hide <in.jpg> <secret file name> <out.jpg>
+-To hide the secret message, enter the command :``` jsteg hide <in.jpg> <secret file name> <out.jpg>```
 
 ![image](https://github.com/ddeepika42/Stegnography/assets/59677495/0df9d57b-18fb-43a3-a122-c7cbf8261af2)
+
+-To extract the secret image from the stego image, enter the following command:
+
+```jsteg reveal <in.jpg> <output file name>```
+
+### 5. Check the maximum payload jsteg can embed
+
 ![image](https://github.com/ddeepika42/Stegnography/assets/59677495/97a1003c-b490-4601-b0f7-304724dd6e26)
 
 -	First Paragraph: 990 characters 
